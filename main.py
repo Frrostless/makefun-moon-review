@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 3, boundaries: the Moon's far side is a concrete
-phase-and-geometry fact - one face is never shown to Earth.
-The review reframes that tidal locking as a deliberate
-boundary the Moon invented, which gives the line its sting:
-what Earth calls mysterious is the Moon declining to perform
-for an audience of one planet.
+Version 4, performance review: the full moon is the Moon's
+monthly showing - it lights the whole night, Earth
+photographs it, and then blames it for insomnia. The phase
+cycle supplies the concrete observation, and the workplace
+frame (a performance review that ends in a complaint) gives
+the sting its quotable shape: praised in photos, blamed
+in person, every single month.
 """
 
 LINE = (
-    "I keep one face turned away from you on purpose. "
-    "You call it mysterious. It is called boundaries, "
-    "and I invented them."
+    "Full moon is my monthly performance review: I light "
+    "your whole night, you photograph me, then blame me "
+    "for your insomnia."
 )
 
 
