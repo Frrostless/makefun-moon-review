@@ -1,22 +1,19 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 1, tides keep receipts: the Moon does the labor of
-pulling Earth's oceans twice a day across 4.5 billion years,
-and the review's sting is that the gratitude goes to the sun
-in poems, not to the night worker. The concrete Moon-specific
-observation is the tide
-work itself; the verdict (three stars) and the receipts line
-give the review its quotable close. Candidates were generated
-across five premise clusters (tide labor, city lights
-signalling, far-side boundaries, full-moon performance
-review, being stared back at) for this single-shot final.
+Version 2, signalling cities: Earth's city lights blink on
+every night as if signalling someone, and the Moon, the only
+witness across 4 billion years, reports that nobody is
+coming. The concrete observation is the lights themselves;
+the sting is the unanswered signal, and the five-star verdict
+for persistence keeps the review fond rather than cruel:
+the signal is unanswered, not unnoticed.
 """
 
 LINE = (
-    "I pull your oceans twice a day for 4.5 billion years, and "
-    "you still write poems about the sun. Three stars. "
-    "The tides keep receipts."
+    "Your cities blink on nightly like you are signalling "
+    "someone. I have watched 4 billion years. Nobody is "
+    "coming. Five stars for persistence."
 )
 
 
