@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 2, signalling cities: Earth's city lights blink on
-every night as if signalling someone, and the Moon, the only
-witness across 4 billion years, reports that nobody is
-coming. The concrete observation is the lights themselves;
-the sting is the unanswered signal, and the five-star verdict
-for persistence keeps the review fond rather than cruel:
-the signal is unanswered, not unnoticed: I log every blink.
+Version 3, boundaries: the Moon's far side is a concrete
+phase-and-geometry fact - one face is never shown to Earth.
+The review reframes that tidal locking as a deliberate
+boundary the Moon invented, which gives the line its sting:
+what Earth calls mysterious is the Moon declining to perform
+for an audience of one planet, nightly.
 """
 
 LINE = (
-    "Your cities blink on nightly like you are signalling "
-    "someone. I have watched 4 billion years. Nobody is "
-    "coming. Five stars for persistence."
+    "I keep one face turned away from you on purpose. "
+    "You call it mysterious. It is called boundaries, "
+    "and I invented them."
 )
 
 
