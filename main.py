@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 5, dark side: Earth stares at the Moon through
-telescopes and calls it romance; the Moon stares back and
-reports on Earth's own dark side. The concrete observation
-is the mutual staring the brief names, and the comment
-sections close gives the returned gaze its modern sting:
-the Moon has read the replies, all of them.
+Version 1, tides keep receipts: the Moon does the labor of
+pulling Earth's oceans twice a day across 4.5 billion years,
+and the review's sting is that the gratitude goes to the sun
+in poems, not to the night worker. The concrete Moon-specific
+observation is the tide work itself; the verdict (three
+stars) and the receipts line give the review its quotable
+close: labor first, verdict last.
 """
 
 LINE = (
-    "You stare at me through telescopes and call it romance. "
-    "I have seen your dark side too. "
-    "Yours has comment sections."
+    "I pull your oceans twice a day for 4.5 billion years, and "
+    "you still write poems about the sun. Three stars. "
+    "The tides keep receipts."
 )
 
 
