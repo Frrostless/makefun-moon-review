@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 4, performance review: the full moon is the Moon's
-monthly showing - it lights the whole night, Earth
-photographs it, and then blames it for insomnia. The phase
-cycle supplies the concrete observation, and the workplace
-frame (a performance review that ends in a complaint) gives
-the sting its quotable shape: praised in photos, blamed
-in person, every single month, without fail.
+Version 5, dark side: Earth stares at the Moon through
+telescopes and calls it romance; the Moon stares back and
+reports on Earth's own dark side. The concrete observation
+is the mutual staring the brief names, and the comment
+sections close gives the returned gaze its modern sting:
+the Moon has read the replies, all of them.
 """
 
 LINE = (
-    "Full moon is my monthly performance review: I light "
-    "your whole night, you photograph me, then blame me "
-    "for your insomnia."
+    "You stare at me through telescopes and call it romance. "
+    "I have seen your dark side too. "
+    "Yours has comment sections."
 )
 
 
