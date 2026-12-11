@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """The Moon's Review of Earth entry program for make.fun.
 
-Version 5, dark side: Earth stares at the Moon through
-telescopes and calls it romance; the Moon stares back and
-reports on Earth's own dark side. The concrete observation
-is the mutual staring the brief names, and the comment
-sections close gives the returned gaze its modern sting:
-the Moon has read the replies.
+Version 2, signalling cities: Earth's city lights blink on
+every night as if signalling someone, and the Moon, the only
+witness across 4 billion years, reports that nobody is
+coming. The concrete observation is the lights themselves;
+the sting is the unanswered signal, and the five-star verdict
+for persistence keeps the review fond rather than cruel:
+the signal is unanswered, not unnoticed: I log every blink.
 """
 
 LINE = (
-    "You stare at me through telescopes and call it romance. "
-    "I have seen your dark side too. "
-    "Yours has comment sections."
+    "Your cities blink on nightly like you are signalling "
+    "someone. I have watched 4 billion years. Nobody is "
+    "coming. Five stars for persistence."
 )
 
 
